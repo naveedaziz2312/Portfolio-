@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hafiz Naveed Aziz | Website & AI Expert</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#020617;color:#fff;padding-bottom:85px;overflow-x:hidden}
+.hero{min-height:100vh;text-align:center;padding:35px 18px;background:radial-gradient(circle at top,#075985,#020617 65%)}
+.crown{font-size:42px;animation:float 2s infinite alternate}
+@keyframes float{to{transform:translateY(-10px)}}
+.hero img{width:min(88vw,380px);border-radius:28px;border:3px solid #facc15;box-shadow:0 0 45px #0284c7;animation:zoom 1.2s ease}
+@keyframes zoom{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:scale(1)}}
+h1{font-size:44px;line-height:1.05;margin:18px 0 8px}h1 span{color:#facc15}
+.tag{display:inline-block;background:#facc15;color:#000;font-weight:bold;padding:9px 18px;border-radius:30px}
+.hero p{color:#cbd5e1;margin:18px auto;max-width:560px;line-height:1.7}
+.btn{display:inline-block;background:#22c55e;color:#fff;text-decoration:none;font-weight:bold;padding:15px 24px;border-radius:35px;margin:6px;box-shadow:0 8px 25px #14532d}
+.btn2{background:#0284c7}
+section{display:none;padding:35px 18px;max-width:1050px;margin:auto;animation:fade .5s}
+section.active{display:block}@keyframes fade{from{opacity:0;transform:translateY(20px)}}
+h2{font-size:34px;text-align:center;margin-bottom:22px}h2 span{color:#facc15}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:#0f172a;border:1px solid #1e40af;border-radius:20px;padding:20px;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:#facc15}
+.card h3{color:#38bdf8;margin-bottom:8px}.card p{color:#cbd5e1;line-height:1.6;font-size:14px}
+.card a{color:#facc15;font-weight:bold;text-decoration:none;display:inline-block;margin-top:12px}
+.card img,.card video{width:100%;border-radius:14px;margin-bottom:12px}
+nav{position:fixed;bottom:0;left:0;right:0;background:#0f172a;border-top:1px solid #1e40af;display:flex;z-index:9}
+nav button{flex:1;background:none;border:0;color:#94a3b8;padding:12px 2px;font-size:13px;cursor:pointer}
+nav button.active{color:#facc15;font-weight:bold}
+.wa{position:fixed;right:16px;bottom:95px;background:#22c55e;color:#fff;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-size:28px;text-decoration:none;box-shadow:0 8px 25px #000}
+input,textarea,select{width:100%;padding:14px;margin:8px 0;border-radius:14px;border:1px solid #334155;background:#0f172a;color:#fff}
+</style></head><body>
+
+<section id="home" class="active" style="max-width:none;padding:0">
+<div class="hero">
+<div class="crown">👑</div>
+<img src="profile.jpg" alt="Hafiz Naveed Aziz">
+<h1>Hafiz <span>Naveed Aziz</span></h1>
+<div class="tag">Website Developer & AI Expert</div>
+<p><b>Turn Your Ideas into Smart Solutions.</b><br>Do you want a website like this for your business? Contact me. I will build it according to your requirement, at an affordable price. View my projects below and order with confidence.</p>
+<a class="btn" href="https://wa.me/923013986828">💬 Order on WhatsApp</a>
+<a class="btn btn2" onclick="show('projects')">View My Projects</a>
+</div></section>
+
+<section id="projects"><h2>My <span>Projects</span></h2><div class="grid" id="plist"></div></section>
+
+<section id="about"><h2>About <span>Me</span></h2>
+<div class="grid">
+<div class="card"><h3>🌐 Website Development</h3><p>Business, Portfolio and E-Commerce websites with premium design.</p></div>
+<div class="card"><h3>🤖 AI Agent Development</h3><p>WhatsApp Bot, Smart Assistant and custom AI agents.</p></div>
+<div class="card"><h3>⚙️ AI Automation</h3><p>Automate your work with powerful AI tools and workflows.</p></div>
+<div class="card"><h3>🎮 Apps & Games</h3><p>Android apps, 2D/3D games and useful tools.</p></div>
+<div class="card"><h3>⚡ Fast Delivery</h3><p>100% Reliable, Affordable Prices and 24/7 Support.</p></div>
+<div class="card"><h3>🏆 Your Success</h3><p>Your success is my priority. Innovate • Automate • Grow</p></div>
+</div></section>
+
+<section id="order"><h2>Order & <span>Contact</span></h2>
+<div class="card">
+<input id="name" placeholder="Your Name">
+<select id="service"><option>Website</option><option>AI Agent</option><option>AI Automation</option><option>App / Game</option></select>
+<textarea id="msg" placeholder="Write your requirement..."></textarea>
+<a class="btn" href="#" onclick="order();return false">Send Order on WhatsApp</a>
+<p style="margin-top:18px">📱 WhatsApp: 03013986828<br><br>
+<a href="https://www.instagram.com/naveedaziz2315">Instagram</a> &nbsp;|&nbsp;
+<a href="https://www.facebook.com/share/1Z5XPXNhtC/">Facebook</a> &nbsp;|&nbsp;
+<a href="https://github.com/naveedaziz2312">GitHub</a></p>
+</div></section>
+
+<a class="wa" href="https://wa.me/923013986828">💬</a>
+<nav>
+<button class="active" onclick="show('home',this)">🏠<br>Home</button>
+<button onclick="show('projects',this)">💼<br>Projects</button>
+<button onclick="show('about',this)">👤<br>About</button>
+<button onclick="show('order',this)">🛒<br>Order</button>
+</nav>
+
+<script>
+const projects=[
+["Subway Surfers Game","https://github.com/naveedaziz2312/subway_surfers-"],
+["Subway Surfers 2","https://github.com/naveedaziz2312/Subway-surfers"],
+["Tarteel Clone","https://github.com/naveedaziz2312/tarteel-clone"],
+["Pakistan Test Preparation","https://github.com/naveedaziz2312/pakistan-test-preparation"],
+["My Portfolio","https://github.com/naveedaziz2312/naveedazizportfolio"],
+["Sindh Job Update","https://github.com/naveedaziz2312/sindh_job_update"],
+["AI Video Automation","https://github.com/hafiznaveedaziz23-stack/aivideoautomation"],
+["Laiba AI Agent","https://github.com/hafiznaveedaziz23-stack/laiba-ai-agent"],
+["AI Agent","https://github.com/hafiznaveedaziz23-stack/AI_Agent"],
+["All Marketing","https://github.com/hafiznaveedaziz23-stack/all-marketing"],
+["Sindh Jobs","https://github.com/hafiznaveedaziz23-stack/sindh_jobs"],
+["Backend System","https://github.com/hafiznaveedaziz23-stack/backend"],
+["Website Project","https://github.com/hafiznaveedaziz23-stack/website"]];
+plist.innerHTML=projects.map((p,i)=>`<div class="card">
+<img src="project${i+1}.jpg" onerror="this.style.display='none'">
+<h3>${p[0]}</h3><p>Real project by Hafiz Naveed Aziz. Click below to view complete work.</p>
+<a href="${p[1]}" target="_blank">View Project →</a></div>`).join('');
+function show(id,btn){document.querySelectorAll('section').forEach(s=>s.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
+if(btn)btn.classList.add('active');window.scrollTo(0,0)}
+function order(){let t=`Assalamualaikum, My name is ${name.value}. I want: ${service.value}. Requirement: ${msg.value}`;
+location.href='https://wa.me/923013986828?text='+encodeURIComponent(t)}
+</script></body></html>
